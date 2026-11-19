@@ -1,0 +1,10 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- 5G icon -->
+    <path
+        android:fillColor="#1A56DB"
+        android:pathData="M3,7h6v2H5v2h3a2,2 0 0,1 2,2v2a2,2 0 0,1 -2,2H3v-2h5v-2H3V7z M14,13h4v2h-4a2,2 0 0,1 -2,-2V9a2,2 0 0,1 2,-2h5v2h-5v4h5v4h-5a4,4 0 0,1 -4,-4v-2a4,4 0 0,1 4,-4z" />
+</vector>

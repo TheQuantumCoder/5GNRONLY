@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">5G NR Only</string>
+    <string name="tile_label">Force 5G</string>
+    <string name="app_tagline">Force pure NR 5G &amp; lock high speed connectivity</string>
+</resources>
