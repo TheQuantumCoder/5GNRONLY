@@ -56,18 +56,20 @@ A modern, high-contrast **Material 3 Light Theme** Android application designed 
 - Android device running Android 8.0+ (API 26 to API 35)
 
 ### Build Debug APK via Terminal
+> Note: `gradle/wrapper/gradle-wrapper.jar` is not committed. Open the project in Android Studio, or run `gradle wrapper` locally with Gradle 8.9 before using `gradlew`.
+
 ```powershell
-# From the project root e:\5G
+# From the repository root
 .\gradlew.bat assembleDebug
 ```
 The compiled APK will be generated at:
 ```
-e:\5G\app\build\outputs\apk\debug\app-debug.apk
+app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ### Install onto Device via ADB
 ```powershell
-adb install -r e:\5G\app\build\outputs\apk\debug\app-debug.apk
+adb install -r app/build/outputs/apk/debug/app-debug.apk
 ```
 
 ---
@@ -79,3 +81,9 @@ adb install -r e:\5G\app\build\outputs\apk\debug\app-debug.apk
 3. **Choose Switching Mode**:
    - **Method A (No Setup)**: Tap **"Open Universal Engineering Menu"** -> follow the 3-step prompt -> select **"NR only"** from the dropdown.
    - **Method B (Automated 1-Tap)**: Launch [Shizuku](https://shizuku.rikka.app/) -> authorize 5G NR Only -> tap **"Force 5G (NR Only)"** directly!
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE).
